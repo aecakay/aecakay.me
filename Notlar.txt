@@ -1,0 +1,13 @@
+$db_host = 'localhost';
+
+$db_name = 'veritabanim';
+
+$db_user = 'veritabanimadmin';
+
+$db_pass = '+00Abd00+'; bunlar benim veritabani bilgilerim. seninle bir websitesi yapacağız. REsponsive tasarım bir site olacak ve #27374D
+
+#526D82
+
+#9DB2BF
+
+#DDE6ED bu renkleri kullanmanı istiyorum. sitemin adı aecakay.me sitedeki tüm veri veritabanına kaydedilecek. siteye girdiğimde benden şifre isteyecek ve bu şifre girilince 1 ay boyunca şifre istemeyecek.şifre  veritabanında kaydedilecek. oluşturacağımız tüm dosya isimleri türkce olacak. tüm sitede aynır renkleri ve tasarımı kullanacağız. ben sana komut vermeden hiçbir özellik eklemeyeceksin.
